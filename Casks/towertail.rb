@@ -1,6 +1,6 @@
 cask "towertail" do
-  version "0.3.17"
-  sha256 "0b3d33ec84a3868de4de4b27b480c746409db5eb5ab2affbc358159535997d05"
+  version "0.3.18"
+  sha256 "2a50203127f11772e9daccf926c0ca4db116f65e6147f823a1e40bcf098aef86"
 
   url "https://github.com/towertail/towertail/releases/download/v#{version}/Towertail.zip"
   name "Towertail"
